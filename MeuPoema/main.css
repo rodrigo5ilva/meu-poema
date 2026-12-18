@@ -1,0 +1,33 @@
+.fundo{
+    background-color: blanchedalmond;
+}
+.titulo{
+    position: absolute;
+    left: 200px;
+    font-size: 40px;
+}
+.pestrofe{
+    position: absolute;
+    left: 300px;
+    top: 200px;
+    font-size: 30px;
+}
+.sertrofe{
+    position: absolute;
+    left: 300px;
+    top: 400px;
+    font-size: 30px;
+}
+.testrofe{
+    position: absolute;
+    left: 900px;
+    top: 200px;
+    font-size: 30px;
+}
+.qestrofe{
+    position: absolute;
+    left: 900px;
+    top: 400px;
+    font-size: 30px;
+} 
+
